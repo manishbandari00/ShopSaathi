@@ -1,0 +1,10 @@
+class: ShopRecord
+table: shop_record
+fields:
+  owner: String
+  revision: int
+  payload: String
+indexes:
+  shop_owner_idx:
+    fields: owner
+    unique: true

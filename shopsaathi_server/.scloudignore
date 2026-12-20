@@ -1,0 +1,16 @@
+# Local credentials, databases and machine-specific configuration
+config/passwords.yaml
+config/google_client_secret.json
+config/firebase_service_account_key.json
+config/production.yaml
+config/staging.yaml
+config/development.yaml
+config/test.yaml
+.serverpod/
+.env
+.env.*
+*.log
+# Include the generated API and the tested Flutter Web build
+!lib/src/generated/**
+!web/**
+!.scloud/**

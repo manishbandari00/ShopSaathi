@@ -1,0 +1,43 @@
+# Files and directories created by pub
+.dart_tool/
+.packages
+
+# Pubspec overrides
+pubspec_overrides.yaml
+
+# Agents
+.dart_skills/
+.agents/
+.claude/
+.gemini/
+.cursor/
+.vscode/mcp.json
+.codex/
+.mcp.json
+
+# Serverpod Cloud CLI
+.scloud/
+
+.vscode/tasks.json
+**/.serverpod/
+**/__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+**/config/passwords.yaml
+**/config/*secret*.json
+**/config/*service_account*.json
+
+# Separate App Studio starter workspace, including its local settings
+/shopsaathi/
+
+# Additional local starter, legacy prototype and machine-specific generated files
+/shopsaathiai/
+/preview/
+/run_preview.py
+/.github/workflows/
+/.vscode/
+/AGENTS.md
+/shopsaathi_server/docker-compose.yaml
+**/.appstudio/
